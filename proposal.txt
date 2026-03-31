@@ -1,0 +1,30 @@
+Olá Miguel,
+
+Analisei cuidadosamente todos os requisitos do seu projeto de gestão de ginásio e já desenvolvi uma versão demo funcional para demonstrar exatamente como pretendo entregar este trabalho.
+
+🔗 Código-fonte: https://github.com/nightfairy5831/gym-management
+
+A demo inclui todas as funcionalidades que descreveu:
+
+👤 Área do Cliente:
+• Painel com visão geral do progresso e próximas sessões
+• Plano de treinos com histórico, treinos futuros e planos personalizados do PT
+• Acompanhamento de medições: peso, massa gorda, massa muscular e outras métricas com gráficos visuais
+• Biblioteca de vídeos tutoriais com filtros por categoria e nível de dificuldade
+• Calendário semanal com sessões agendadas e estado de confirmação
+
+🏢 Área Interna (Staff / PTs):
+• Dashboard de gestão com receita mensal, clientes ativos e sessões do dia
+• Gestão completa de clientes: perfis, medições, planos de treino
+• Quadro Kanban para tarefas internas da equipa
+• Sistema de comunicação: campanhas (promoções, avisos, lembretes) e mensagens diretas com clientes
+• Gestão de pagamentos: histórico, estados (pago, pendente, em dívida) e envio de lembretes
+
+Stack tecnológica: Next.js, TypeScript, Tailwind CSS — design responsivo para mobile, tablet e desktop. A arquitetura está preparada para integração com backend (API REST, base de dados) e futura versão mobile com React Native.
+
+Tenho disponibilidade para iniciar imediatamente e estou confiante em entregar um produto final de alta qualidade que corresponda à sua visão.
+
+Fico à disposição para esclarecer qualquer dúvida.
+
+Cumprimentos,
+Kim
