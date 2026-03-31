@@ -1,0 +1,1 @@
+Hi Miguel, I built a working demo of your gym app — both the client portal and staff management side are live. Would love to hear your thoughts when you get a chance to explore it.
